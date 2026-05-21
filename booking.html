@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бронирование – TravelWorld</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="blocks/header/header.css">
+    <link rel="stylesheet" href="blocks/booking-item/booking-item.css">
+    <link rel="stylesheet" href="blocks/order-summary/order-summary.css">
+    <link rel="stylesheet" href="blocks/footer/footer.css">
+    <link rel="stylesheet" href="pages/booking.css">
+    <link rel="icon" href="images/favicon.ico">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <a href="index.html" class="header__logo">🌍 TravelWorld</a>
+            <button class="header__burger" aria-label="Меню">
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li class="header__menu-item"><a href="index.html" class="header__link">Главная</a></li>
+                    <li class="header__menu-item"><a href="catalog.html" class="header__link">Туры</a></li>
+                    <li class="header__menu-item"><a href="booking.html" class="header__link header__link--booking header__link--active">
+                        🛒 Бронирование
+                        <span class="header__booking-count" id="booking-count">0</span>
+                    </a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <h1 class="page__title">Мои бронирования</h1>
+        <div style="display:flex;gap:2rem;max-width:1200px;margin:0 auto;padding:0 2rem 2rem;flex-wrap:wrap;">
+            <div style="flex:1;min-width:300px;" id="booking-items">
+                <p class="booking-empty">У вас пока нет забронированных туров.</p>
+            </div>
+            <div style="width:350px;" id="order-summary-container"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <p class="footer__copy">© 2026 TravelWorld. Все права защищены. Учебный проект.</p>
+        </div>
+    </footer>
+
+    <script src="blocks/header/header.js"></script>
+    <script src="scripts/booking.js"></script>
+</body>
+</html>

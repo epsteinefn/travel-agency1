@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelWorld – Туры по всему миру</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="blocks/header/header.css">
+    <link rel="stylesheet" href="blocks/hero/hero.css">
+    <link rel="stylesheet" href="blocks/tour-card/tour-card.css">
+    <link rel="stylesheet" href="blocks/footer/footer.css">
+    <link rel="stylesheet" href="pages/index.css">
+    <link rel="icon" href="images/favicon.ico">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <a href="index.html" class="header__logo">🌍 TravelWorld</a>
+            <button class="header__burger" aria-label="Меню">
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li class="header__menu-item"><a href="index.html" class="header__link header__link--active">Главная</a></li>
+                    <li class="header__menu-item"><a href="catalog.html" class="header__link">Туры</a></li>
+                    <li class="header__menu-item"><a href="booking.html" class="header__link header__link--booking">
+                        🛒 Бронирование
+                        <span class="header__booking-count" id="booking-count">0</span>
+                    </a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <img src="images/hero-bg.jpg" alt="Пляж" class="hero__bg">
+            <div class="hero__overlay"></div>
+            <div class="hero__content">
+                <h1 class="hero__title">Откройте мир с TravelWorld</h1>
+                <p class="hero__subtitle">Лучшие предложения по турам в 50+ стран. Индивидуальный подход и гарантия лучшей цены.</p>
+                <a href="catalog.html" class="hero__button">Подобрать тур</a>
+            </div>
+        </section>
+
+        <section style="max-width:1200px;margin:4rem auto;padding:0 1rem;">
+            <h2 style="text-align:center;font-size:2rem;margin-bottom:2rem;">Популярные направления</h2>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;">
+                <!-- Карточка 1 -->
+                <article class="tour-card">
+                    <div class="tour-card__image-wrapper">
+                        <img src="images/tour-1.jpg" alt="Мальдивы" class="tour-card__image">
+                        <span class="tour-card__badge">Хит продаж</span>
+                    </div>
+                    <div class="tour-card__content">
+                        <h3 class="tour-card__title">Мальдивы, 7 ночей</h3>
+                        <div class="tour-card__details">
+                            <span class="tour-card__detail">🏨 5★ отель</span>
+                            <span class="tour-card__detail">✈️ Перелёт включён</span>
+                        </div>
+                        <p class="tour-card__description">Райский отдых на бирюзовых атоллах. Всё включено.</p>
+                        <div class="tour-card__footer">
+                            <span class="tour-card__price">от 120 000 ₽</span>
+                            <button class="tour-card__button" data-tour-id="maldives" data-tour-name="Мальдивы, 7 ночей" data-tour-price="120000">Забронировать</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Карточка 2 -->
+                <article class="tour-card">
+                    <div class="tour-card__image-wrapper">
+                        <img src="images/tour-2.jpg" alt="Париж" class="tour-card__image">
+                    </div>
+                    <div class="tour-card__content">
+                        <h3 class="tour-card__title">Париж, 5 дней</h3>
+                        <div class="tour-card__details">
+                            <span class="tour-card__detail">🏨 4★ отель</span>
+                            <span class="tour-card__detail">🎫 Экскурсии</span>
+                        </div>
+                        <p class="tour-card__description">Романтика столицы Франции. Лувр, Эйфелева башня и уютные кафе.</p>
+                        <div class="tour-card__footer">
+                            <span class="tour-card__price">от 65 000 ₽</span>
+                            <button class="tour-card__button" data-tour-id="paris" data-tour-name="Париж, 5 дней" data-tour-price="65000">Забронировать</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Карточка 3 -->
+                <article class="tour-card">
+                    <div class="tour-card__image-wrapper">
+                        <img src="images/tour-3.jpg" alt="Байкал" class="tour-card__image">
+                        <span class="tour-card__badge">Новинка</span>
+                    </div>
+                    <div class="tour-card__content">
+                        <h3 class="tour-card__title">Байкал, 6 дней</h3>
+                        <div class="tour-card__details">
+                            <span class="tour-card__detail">🏕️ Эко-тур</span>
+                            <span class="tour-card__detail">🚐 Трансфер</span>
+                        </div>
+                        <p class="tour-card__description">Великое озеро Сибири. Лёд, тайга и чистейший воздух.</p>
+                        <div class="tour-card__footer">
+                            <span class="tour-card__price">от 45 000 ₽</span>
+                            <button class="tour-card__button" data-tour-id="baikal" data-tour-name="Байкал, 6 дней" data-tour-price="45000">Забронировать</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <p class="footer__copy">© 2026 TravelWorld. Все права защищены. Учебный проект.</p>
+        </div>
+    </footer>
+
+    <script src="blocks/header/header.js"></script>
+    <script src="scripts/booking.js"></script>
+</body>
+</html>
